@@ -1,0 +1,15 @@
+# Environment variables
+.env
+
+# Video generation artifacts & recordings
+build_video.py
+scene_*
+concat_list.txt
+*.mp4
+*.mp3
+*.cast
+*.gif
+
+# System & editor files
+.DS_Store
+Thumbs.db
